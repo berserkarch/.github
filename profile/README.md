@@ -6,7 +6,7 @@
 [![Downloads (SourceForge)](https://img.shields.io/sourceforge/dt/berserkarch.svg)](https://sourceforge.net/projects/berserkarch/files/latest/download)
 [![Subreddit](https://img.shields.io/reddit/subreddit-subscribers/BerserkArch?style=social)](https://reddit.com/r/BerserkArch)
 
-**Berserk Arch** is a bleeding-edge, security-focused, performance-tuned Arch Linux-based operating system crafted for hackers, developers, and technical users. It ships a modular desktop environment selection, a curated offensive security tool manager (`berserk`), signed package infrastructure, and a minimal-by-design base — giving you full control from the first boot.
+**Berserk Arch** is a bleeding-edge, security-focused, performance-tuned Arch Linux-based operating system crafted for hackers, developers, and technical users. It ships a modular desktop environment selection, its own TUI installer (`falconia`), desktop shell (`berserker`) and tuned kernel, a curated offensive security tool manager (`berserk`), signed package infrastructure, and a minimal-by-design base — giving you full control from the first boot.
 
 > ⚠️ **This is not a beginner-friendly distro.** You are expected to know your way around Linux.
 
@@ -28,11 +28,34 @@ Six pre-configured desktop environments — pick what fits your workflow:
 |---------|-------|
 | **DWM** | X11 tiling WM |
 | **Hyprland** | Wayland-native, composited, fast |
-| **i3wm** | X11 tiling, battle-tested |
-| **Openbox** | Lightweight floating WM |
+| **i3wm** | X11 tiling, battle-tested, with the Berserker shell |
 | **XFCE4** | Solid GTK desktop, recommended default |
 | **GNOME** | Full GNOME shell |
 | **KDE Plasma** | Full KDE stack |
+
+---
+
+### 🦅 `falconia` — The Installer
+
+A single-binary TUI installer, run straight from the live ISO:
+
+- Guided or manual partitioning, ext4 / btrfs / xfs, full-disk LUKS encryption
+- GRUB or systemd-boot, Windows dual-boot detection
+- Automatic hardware setup: CPU microcode, NVIDIA, Broadcom Wi-Fi, VM guest tools
+- **Resumable**: a failed install picks up from the failed step with `--resume`, even after a reboot
+- `--dry-run` walks the whole install without touching a disk
+
+```sh
+sudo falconia
+```
+
+> See: [`berserkarch/falconia`](https://github.com/berserkarch/falconia)
+
+### 🧠 `berserker` — Desktop Shell
+
+The Berserk Arch desktop shell, built on Quickshell: bar, dock, dashboard, launcher, notifications and lockscreen in one. X11/i3 is a first-class target, not an afterthought.
+
+> See: [`berserkarch/berserker`](https://github.com/berserkarch/berserker)
 
 ---
 
@@ -62,11 +85,12 @@ berserk update                        # update everything
 
 ### 📦 Package Mirrors
 
-Three signed repos on top of the full Arch ecosystem:
+Four signed repos on top of the full Arch ecosystem:
 
 - `berserkarch-core` — core distro packages
-- `berserkarch-aur` — curated AUR packages, pre-built
 - `berserkarch-extra` — extended tooling and utilities
+- `berserkarch-aur` — curated AUR packages, pre-built
+- `berserkarch-kernel` — `berserk-kernel`: CachyOS base with BORE + sched-ext and Berserk tuning
 
 Full mirror setup: [wiki.berserkarch.org](https://wiki.berserkarch.org)
 
@@ -94,7 +118,7 @@ Everything lives at *[wiki.berserkarch.org](https://wiki.berserkarch.org)*:
 - [Installing the System](https://wiki.berserkarch.org/installation/install/)
 - [berserk Tool Manager](https://github.com/thehackersbrain/berserk)
 - [Docker Containers](https://wiki.berserkarch.org/containers/docker/)
-- [Keyboard Shortcuts](https://wiki.berserkarch.org/keyboard-shortcuts/)
+- Keyboard Shortcuts: [i3wm](https://wiki.berserkarch.org/keyboard-shortcuts/i3wm-keybinds/) · [Hyprland](https://wiki.berserkarch.org/keyboard-shortcuts/hyprland-keybinds/) · [DWM](https://wiki.berserkarch.org/keyboard-shortcuts/dwm-keybinds/)
 - [Changelogs](https://wiki.berserkarch.org/changelogs/)
 
 ---
