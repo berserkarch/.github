@@ -1,11 +1,11 @@
 # 🩸 Berserk Arch
 
-[![Berserk Arch](https://img.shields.io/badge/Berserk%20Arch-282a36?style=for-the-badge&logo=arch-linux&logoColor=red)](https://berserkarch.xyz)
+[![Berserk Arch](https://img.shields.io/badge/Berserk%20Arch-282a36?style=for-the-badge&logo=arch-linux&logoColor=red)](https://berserkarch.org)
 [![License](https://img.shields.io/badge/license-GPLv3-blue)](https://www.gnu.org/licenses/gpl-3.0.en.html)
-[![ISO Release](https://img.shields.io/badge/ISO-Beta_Released-success)](https://berserkarch.xyz)
-[![Mirror Status](https://img.shields.io/badge/mirrors-signed-green)](https://wiki.berserkarch.xyz/mirrors)
+[![ISO Release](https://img.shields.io/badge/ISO-Beta_Released-success)](https://berserkarch.org)
+[![Mirror Status](https://img.shields.io/badge/mirrors-signed-green)](https://wiki.berserkarch.org/mirrors)
 [![Subreddit](https://img.shields.io/reddit/subreddit-subscribers/BerserkArch?style=social)](https://reddit.com/r/BerserkArch)
-[![Wiki](https://img.shields.io/badge/Readthedocs-%23000000.svg?style=for-the-badge&logo=readthedocs&logoColor=white)](https://wiki.berserkarch.xyz/)
+[![Wiki](https://img.shields.io/badge/Readthedocs-%23000000.svg?style=for-the-badge&logo=readthedocs&logoColor=white)](https://wiki.berserkarch.org/)
 
 **Berserk Arch** is a security-focused, performance-tuned Arch Linux-based operating system tailored for developers, hackers, and technical users. It offers a modular environment with pre-configured desktop profiles, secure package infrastructure, and curated toolsets — all designed with flexibility, clarity, and control in mind.
 
@@ -29,13 +29,13 @@ Berserk Arch is built as a modular, GitOps-style ecosystem:
 
 ### 🔥 Get the Beta ISO
 
-- Download from the [Official Site](https://berserkarch.xyz)
+- Download from the [Official Site](https://berserkarch.org)
 - Verify using `.sig` or `sha256sum`
 - Boot the ISO → Calamares Installer → Get hacking
 
 ### 📚 Read the Docs
 
-- Installation Guide, Post-Install Setup, Configs: [wiki.berserkarch.xyz](https://wiki.berserkarch.xyz)
+- Installation Guide, Post-Install Setup, Configs: [wiki.berserkarch.org](https://wiki.berserkarch.org)
 - Bug reports, feedback, feature requests:
   - GitLab issues or
   - Subreddit thread: [r/BerserkArch](https://reddit.com/r/BerserkArch)
@@ -61,8 +61,8 @@ Berserk Arch is built as a modular, GitOps-style ecosystem:
 
 ## 🌐 Links
 
-- 🔗 Website: [https://berserkarch.xyz](https://berserkarch.xyz)
-- 📖 Wiki: [https://wiki.berserkarch.xyz](https://wiki.berserkarch.xyz)
+- 🔗 Website: [https://berserkarch.org](https://berserkarch.org)
+- 📖 Wiki: [https://wiki.berserkarch.org](https://wiki.berserkarch.org)
 - 🗨️ Subreddit: [https://reddit.com/r/BerserkArch](https://reddit.com/r/BerserkArch)
 - 📦 Mirrors: Signed `berserk-core`, `berserk-aur`, `berserk-extra` (see wiki for usage)
 - 🧑‍💻 GitLab Group: [https://gitlab.com/berserkarch](https://gitlab.com/berserkarch)
