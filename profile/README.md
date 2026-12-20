@@ -92,7 +92,7 @@ Four signed repos on top of the full Arch ecosystem:
 - `berserkarch-aur` — curated AUR packages, pre-built
 - `berserkarch-kernel` — `berserk-kernel`: CachyOS base with BORE + sched-ext and Berserk tuning
 
-Full mirror setup: [wiki.berserkarch.org](https://wiki.berserkarch.org)
+Full mirror setup: [berserkarch.org/wiki](https://berserkarch.org/wiki)
 
 ---
 
@@ -113,13 +113,13 @@ Always verify with `.sig` or `sha256sum` before flashing.
 
 ## 📚 Documentation
 
-Everything lives at *[wiki.berserkarch.org](https://wiki.berserkarch.org)*:
+Everything lives at *[berserkarch.org/wiki](https://berserkarch.org/wiki)*:
 
-- [Installing the System](https://wiki.berserkarch.org/installation/install/)
+- [Installing the System](https://berserkarch.org/wiki/installation/install/)
 - [berserk Tool Manager](https://github.com/thehackersbrain/berserk)
-- [Docker Containers](https://wiki.berserkarch.org/containers/docker/)
-- Keyboard Shortcuts: [i3wm](https://wiki.berserkarch.org/keyboard-shortcuts/i3wm-keybinds/) · [Hyprland](https://wiki.berserkarch.org/keyboard-shortcuts/hyprland-keybinds/) · [DWM](https://wiki.berserkarch.org/keyboard-shortcuts/dwm-keybinds/)
-- [Changelogs](https://wiki.berserkarch.org/changelogs/)
+- [Docker Containers](https://berserkarch.org/wiki/containers/docker/)
+- Keyboard Shortcuts: [i3wm](https://berserkarch.org/wiki/keyboard-shortcuts/i3wm-keybinds/) · [Hyprland](https://berserkarch.org/wiki/keyboard-shortcuts/hyprland-keybinds/) · [DWM](https://wiki.berserkarch.org/keyboard-shortcuts/dwm-keybinds/)
+- [Changelogs](https://berserkarch.org/wiki/changelogs/)
 
 ---
 
@@ -137,7 +137,7 @@ Everything lives at *[wiki.berserkarch.org](https://wiki.berserkarch.org)*:
 | | |
 |-|-|
 | 🔗 Website | [berserkarch.org](https://berserkarch.org) |
-| 📖 Wiki | [wiki.berserkarch.org](https://wiki.berserkarch.org) |
+| 📖 Wiki | [berserkarch.org/wiki](https://berserkarch.org/wiki) |
 | 🗨️ Subreddit | [r/BerserkArch](https://reddit.com/r/BerserkArch) |
 | 🧑‍💻 GitLab | [gitlab.com/berserkarch](https://gitlab.com/berserkarch) |
 | 🐙 GitHub | [github.com/berserkarch](https://github.com/berserkarch) |
