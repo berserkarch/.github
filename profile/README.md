@@ -92,6 +92,8 @@ Four signed repos on top of the full Arch ecosystem:
 - `berserkarch-aur` — curated AUR packages, pre-built
 - `berserkarch-kernel` — `berserk-kernel`: CachyOS base with BORE + sched-ext and Berserk tuning
 
+The first three are served from `packages.berserkarch.org` (Cloudflare R2), with GitLab and GitHub as fallback mirrors; the kernel from `kernels.berserkarch.org`.
+
 Using the repos on another Arch system: the [`berserkarch-core` README](https://github.com/berserkarch/berserkarch-core) has the key and `pacman.conf` setup.
 
 ---
@@ -128,7 +130,7 @@ Everything lives at *[berserkarch.org/wiki](https://berserkarch.org/wiki)*:
 - **Tools**: add entries to the [berserk-repo](https://github.com/berserkarch/berserk-repo) catalog YAML — profiles, categories, installers, Docker containers
 - **Packages**: help test and maintain `berserkarch-core`, `berserkarch-aur`, `berserkarch-extra`
 - **Docs**: write guides, post configs, document use-cases on the wiki
-- **Bug reports**: issues on the matching repo ([GitHub](https://github.com/berserkarch) for the apps, [GitLab](https://gitlab.com/berserkarch) for packages and the ISO) or [r/BerserkArch](https://reddit.com/r/BerserkArch)
+- **Bug reports**: GitHub issues on the app's repo ([falconia](https://github.com/berserkarch/falconia/issues), [berserker](https://github.com/berserkarch/berserker/issues), ...), [berserkarch-core](https://github.com/berserkarch/berserkarch-core/issues) for packages and the ISO, or [r/BerserkArch](https://reddit.com/r/BerserkArch)
 
 ---
 
