@@ -27,9 +27,9 @@ Six pre-configured desktop environments — pick what fits your workflow:
 | Profile | Notes |
 |---------|-------|
 | **DWM** | X11 tiling WM |
-| **Hyprland** | Wayland-native, composited, fast |
+| **Hyprland** | Wayland-native, composited, fast, with the Berserker shell |
 | **i3wm** | X11 tiling, battle-tested, with the Berserker shell |
-| **XFCE4** | Solid GTK desktop, recommended default |
+| **XFCE4** | Solid GTK desktop with the Berserker shell, recommended default |
 | **GNOME** | Full GNOME shell |
 | **KDE Plasma** | Full KDE stack |
 
@@ -53,7 +53,7 @@ sudo falconia
 
 ### 🧠 `berserker` — Desktop Shell
 
-The Berserk Arch desktop shell, built on Quickshell: bar, dock, dashboard, launcher, notifications and lockscreen in one. X11/i3 is a first-class target, not an afterthought.
+The Berserk Arch desktop shell, built on Quickshell: bar, dock, dashboard, launcher, notifications and lockscreen in one. It runs the XFCE, i3 and Hyprland editions, and X11 is a first-class target, not an afterthought.
 
 > See: [`berserkarch/berserker`](https://github.com/berserkarch/berserker)
 
@@ -92,7 +92,7 @@ Four signed repos on top of the full Arch ecosystem:
 - `berserkarch-aur` — curated AUR packages, pre-built
 - `berserkarch-kernel` — `berserk-kernel`: CachyOS base with BORE + sched-ext and Berserk tuning
 
-Full mirror setup: [berserkarch.org/wiki](https://berserkarch.org/wiki)
+Using the repos on another Arch system: the [`berserkarch-core` README](https://github.com/berserkarch/berserkarch-core) has the key and `pacman.conf` setup.
 
 ---
 
@@ -118,8 +118,8 @@ Everything lives at *[berserkarch.org/wiki](https://berserkarch.org/wiki)*:
 - [Installing the System](https://berserkarch.org/wiki/installation/install/)
 - [berserk Tool Manager](https://github.com/thehackersbrain/berserk)
 - [Docker Containers](https://berserkarch.org/wiki/containers/docker/)
-- Keyboard Shortcuts: [i3wm](https://berserkarch.org/wiki/keyboard-shortcuts/i3wm-keybinds/) · [Hyprland](https://berserkarch.org/wiki/keyboard-shortcuts/hyprland-keybinds/) · [DWM](https://wiki.berserkarch.org/keyboard-shortcuts/dwm-keybinds/)
-- [Changelogs](https://berserkarch.org/wiki/changelogs/)
+- Keyboard Shortcuts: [Berserker (XFCE, i3, Hyprland)](https://berserkarch.org/wiki/keyboard-shortcuts/berserker-keybinds/) · [i3wm](https://berserkarch.org/wiki/keyboard-shortcuts/i3wm-keybinds/) · [Hyprland](https://berserkarch.org/wiki/keyboard-shortcuts/hyprland-keybinds/) · [DWM](https://berserkarch.org/wiki/keyboard-shortcuts/dwm-keybinds/)
+- [Changelogs](https://berserkarch.org/wiki/changelog)
 
 ---
 
@@ -128,7 +128,7 @@ Everything lives at *[berserkarch.org/wiki](https://berserkarch.org/wiki)*:
 - **Tools**: add entries to the [berserk-repo](https://github.com/berserkarch/berserk-repo) catalog YAML — profiles, categories, installers, Docker containers
 - **Packages**: help test and maintain `berserkarch-core`, `berserkarch-aur`, `berserkarch-extra`
 - **Docs**: write guides, post configs, document use-cases on the wiki
-- **Bug reports**: [GitLab Issues](https://gitlab.com/berserkarch) or [r/BerserkArch](https://reddit.com/r/BerserkArch)
+- **Bug reports**: issues on the matching repo ([GitHub](https://github.com/berserkarch) for the apps, [GitLab](https://gitlab.com/berserkarch) for packages and the ISO) or [r/BerserkArch](https://reddit.com/r/BerserkArch)
 
 ---
 
@@ -148,4 +148,6 @@ Everything lives at *[berserkarch.org/wiki](https://berserkarch.org/wiki)*:
 ## 🩸 Final Note
 
 Berserk Arch is not designed to be easy.  
-> **Built by hacker, for hackers.**
+It's designed to make **you** powerful.
+
+> **Built by a hacker, for hackers.**
