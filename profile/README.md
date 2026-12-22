@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/license-GPLv3-blue)](https://www.gnu.org/licenses/gpl-3.0.en.html)
 [![ISO Release](https://img.shields.io/badge/ISO-Stable_Release-success)](https://berserkarch.org/download)
 [![Downloads (SourceForge)](https://img.shields.io/sourceforge/dt/berserkarch.svg)](https://sourceforge.net/projects/berserkarch/files/latest/download)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/EmY4x2WHf8)
+[![Discord](https://img.shields.io/discord/1583544636150915105?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/EmY4x2WHf8)
 [![Subreddit](https://img.shields.io/reddit/subreddit-subscribers/BerserkArch?style=social)](https://reddit.com/r/BerserkArch)
 
 **Berserk Arch** is a bleeding-edge, security-focused, performance-tuned Arch Linux-based operating system crafted for hackers, developers, and technical users. It ships a modular desktop environment selection, its own TUI installer (`falconia`), desktop shell (`berserker`) and tuned kernel, its default package manager for the system, the AUR and security tools (`berserk`), signed package infrastructure, and a minimal-by-design base — giving you full control from the first boot.
