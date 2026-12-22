@@ -6,7 +6,7 @@
 [![Downloads (SourceForge)](https://img.shields.io/sourceforge/dt/berserkarch.svg)](https://sourceforge.net/projects/berserkarch/files/latest/download)
 [![Subreddit](https://img.shields.io/reddit/subreddit-subscribers/BerserkArch?style=social)](https://reddit.com/r/BerserkArch)
 
-**Berserk Arch** is a bleeding-edge, security-focused, performance-tuned Arch Linux-based operating system crafted for hackers, developers, and technical users. It ships a modular desktop environment selection, its own TUI installer (`falconia`), desktop shell (`berserker`) and tuned kernel, a curated offensive security tool manager (`berserk`), signed package infrastructure, and a minimal-by-design base — giving you full control from the first boot.
+**Berserk Arch** is a bleeding-edge, security-focused, performance-tuned Arch Linux-based operating system crafted for hackers, developers, and technical users. It ships a modular desktop environment selection, its own TUI installer (`falconia`), desktop shell (`berserker`) and tuned kernel, its default package manager for the system, the AUR and security tools (`berserk`), signed package infrastructure, and a minimal-by-design base — giving you full control from the first boot.
 
 > ⚠️ **This is not a beginner-friendly distro.** You are expected to know your way around Linux.
 
@@ -60,9 +60,9 @@ The Berserk Arch desktop shell, built on Quickshell: bar, dock, dashboard, launc
 
 ---
 
-### 🛠️ `berserk` — Tool and Package Manager
+### 🛠️ `berserk` — Package Manager
 
-The flagship tool. `berserk` manages your entire hacking toolkit from a single command — always pulling from original sources, always latest:
+The default package manager for Berserk Arch. `berserk` manages the system, the AUR and your entire hacking toolkit from a single command — always pulling from original sources, always latest:
 
 - **Multi-backend**: installs via `go`, `cargo`, `pipx`, `npm`, `gem`, `pacman`, and GitHub releases
 - **Fallback**: anything outside the catalog comes from pacman's repos, then the AUR (always asks first)
@@ -121,7 +121,7 @@ Always verify with `.sig` or `sha256sum` before flashing.
 Everything lives at *[berserkarch.org/wiki](https://berserkarch.org/wiki)*:
 
 - [Installing the System](https://berserkarch.org/wiki/installation/install/)
-- [berserk Tool Manager](https://github.com/thehackersbrain/berserk)
+- [berserk Package Manager](https://github.com/thehackersbrain/berserk)
 - [Docker Containers](https://berserkarch.org/wiki/containers/docker/)
 - Keyboard Shortcuts: [Berserker (XFCE, i3, Hyprland)](https://berserkarch.org/wiki/keyboard-shortcuts/berserker-keybinds/) · [i3wm](https://berserkarch.org/wiki/keyboard-shortcuts/i3wm-keybinds/) · [Hyprland](https://berserkarch.org/wiki/keyboard-shortcuts/hyprland-keybinds/) · [DWM](https://berserkarch.org/wiki/keyboard-shortcuts/dwm-keybinds/)
 - [Changelogs](https://berserkarch.org/wiki/changelog)
