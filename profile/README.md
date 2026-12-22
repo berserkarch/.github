@@ -29,7 +29,7 @@ Six pre-configured desktop environments — pick what fits your workflow:
 | **DWM** | X11 tiling WM |
 | **Hyprland** | Wayland-native, composited, fast, with the Berserker shell |
 | **i3wm** | X11 tiling, battle-tested, with the Berserker shell |
-| **XFCE4** | Solid GTK desktop with the Berserker shell, recommended default |
+| **XFCE4** | Solid GTK desktop with the Berserker shell |
 | **GNOME** | Full GNOME shell |
 | **KDE Plasma** | Full KDE stack |
 
@@ -41,7 +41,8 @@ A single-binary TUI installer, run straight from the live ISO:
 
 - Guided or manual partitioning, ext4 / btrfs / xfs, full-disk LUKS encryption
 - GRUB or systemd-boot, Windows dual-boot detection
-- Automatic hardware setup: CPU microcode, NVIDIA, Broadcom Wi-Fi, VM guest tools
+- Automatic hardware setup: CPU microcode, NVIDIA, Broadcom Wi-Fi, VM guest tools, and a desktop recommended for your machine
+- `berserk-kernel` by default, with the stock kernel as a fallback
 - **Resumable**: a failed install picks up from the failed step with `--resume`, even after a reboot
 - `--dry-run` walks the whole install without touching a disk
 
@@ -59,11 +60,13 @@ The Berserk Arch desktop shell, built on Quickshell: bar, dock, dashboard, launc
 
 ---
 
-### 🛠️ `berserk` — Offensive Security Tool Manager
+### 🛠️ `berserk` — Tool and Package Manager
 
 The flagship tool. `berserk` manages your entire hacking toolkit from a single command — always pulling from original sources, always latest:
 
 - **Multi-backend**: installs via `go`, `cargo`, `pipx`, `npm`, `gem`, `pacman`, and GitHub releases
+- **Fallback**: anything outside the catalog comes from pacman's repos, then the AUR (always asks first)
+- **Full updates**: `berserk update` covers news, the system, the AUR and your tools
 - **Profiles**: install entire toolkits by use case (OSCP loadout, AD attacks, web, recon, post-exploitation...)
 - **Categories**: fine-grained tagging for targeted installs
 - **Docker catalog**: run pre-configured containers (Kali CLI, Tor Browser, etc.) without managing image names
@@ -77,10 +80,10 @@ berserk install --profile ad-attacks  # install a full profile
 berserk install nuclei naabu          # install specific tools
 berserk search bloodhound             # search the catalog
 berserk run kali-cli                  # run a Docker container
-berserk update                        # update everything
+berserk update                        # update the system and your tools
 ```
 
-> `berserk` also installs standalone on **Kali**, **Parrot**, and any **Arch-based** system.  
+> `berserk` also installs standalone on any **Arch-based** system. (v0.2.7 was the last release for Kali, Parrot and Debian.)  
 > See: [`thehackersbrain/berserk`](https://github.com/thehackersbrain/berserk)
 
 ### 📦 Package Mirrors
